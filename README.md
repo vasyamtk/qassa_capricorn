@@ -247,7 +247,7 @@ sh patch_boot_after_flash.sh --reboot
   сборку без него), либо возьмите `boot_images/boot-v11-layout.img` без DTfix
   и без Appender. Appender для unlocked не требуется.
 
-Готовые boot-образы (только для текущей сборки QASSA 1828/1845):
+Готовые boot-образы для текущей сборки QASSA 1828/1845 (лежат локально в `boot_images/`, не коммитятся в git; также доступны в Telegram-релизе):
 - `boot_images/boot-dtfix-miui8-layout-appender.img` — stock QASSA + DTfix + Appender
 - `boot_images/boot-v11-layout.img` — исходный V11-layout boot
 - `boot_images/magisk-preinit-appender.img` — QASSA + Magisk 31.1 + `PREINITDEVICE=userdata` + Appender
@@ -335,6 +335,6 @@ patches/                             — device/kernel/Settings патчи и ov
 source/                              — изменённые исходники (для справки/сверки)
 scripts/bypass/                      — Appender/bypass-скрипты и документация
 scripts/fix_magisk_boot.sh           — автоматизация добавления PREINITDEVICE (см. ниже)
-boot_images/                         — готовые boot-образы для этой сборки (локально)
+boot_images/                         — готовые boot-образы для этой сборки (локально, вне git)
 reference/                           — README/текст релиза для TG-канала
 ```
