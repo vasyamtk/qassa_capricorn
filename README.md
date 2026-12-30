@@ -273,7 +273,7 @@ V11.0.2.0.OAGCNXM; `NON-HLOS.bin` → modem, `adspso.bin` → dsp,
 
 ---
 
-## 10. Магический фикс Magisk 31.1 (PREINITDEVICE)
+## 10. фикс Magisk 31.1 (PREINITDEVICE)
 
 Проблема на QASSA: Magisk app после прошивки Magisk-patched boot пишет
 `Requires additional setup` → «reinstall Magisk within app», в логе
