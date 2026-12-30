@@ -1,0 +1,74 @@
+From b46fa993d36cc9cac6b22bf72cbf55f19cfad54e Mon Sep 17 00:00:00 2001
+From: vasyamtk <vasyamtk320@gmail.com>
+Date: Tue, 29 Dec 2026 05:02:14 +0400
+Subject: [PATCH] capricorn: Adapt product config for QASSA
+
+---
+ AndroidProducts.mk                      | 8 ++++----
+ device.mk                               | 4 ----
+ aosp_capricorn.mk => qassa_capricorn.mk | 6 +++---
+ 3 files changed, 7 insertions(+), 11 deletions(-)
+ rename aosp_capricorn.mk => qassa_capricorn.mk (91%)
+
+diff --git a/AndroidProducts.mk b/AndroidProducts.mk
+index 29aff93..d60fe16 100644
+--- a/AndroidProducts.mk
++++ b/AndroidProducts.mk
+@@ -14,9 +14,9 @@
+ # limitations under the License.
+ 
+ PRODUCT_MAKEFILES := \
+-    $(LOCAL_DIR)/aosp_capricorn.mk
++    $(LOCAL_DIR)/qassa_capricorn.mk
+ 
+ COMMON_LUNCH_CHOICES := \
+-    aosp_capricorn-user \
+-    aosp_capricorn-userdebug \
+-    aosp_capricorn-eng
++    qassa_capricorn-user \
++    qassa_capricorn-userdebug \
++    qassa_capricorn-eng
+diff --git a/device.mk b/device.mk
+index fa5027c..2e5077d 100644
+--- a/device.mk
++++ b/device.mk
+@@ -49,10 +49,6 @@ PRODUCT_PACKAGES += \
+ PRODUCT_PACKAGES += \
+     android.hardware.biometrics.fingerprint@2.1
+ 
+-# FlipFlap
+-PRODUCT_PACKAGES += \
+-    FlipFlap
+-
+ # Input
+ PRODUCT_COPY_FILES += \
+     $(LOCAL_PATH)/keylayout/atmel-maxtouch.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/atmel-maxtouch.kl \
+diff --git a/aosp_capricorn.mk b/qassa_capricorn.mk
+similarity index 91%
+rename from aosp_capricorn.mk
+rename to qassa_capricorn.mk
+index bcc6515..7fb0624 100644
+--- a/aosp_capricorn.mk
++++ b/qassa_capricorn.mk
+@@ -21,15 +21,15 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+ # Inherit from capricorn device
+ $(call inherit-product, device/xiaomi/capricorn/device.mk)
+ 
+-# Inherit some common PixelExperience stuff.
+-$(call inherit-product, vendor/aosp/config/common_full_phone.mk)
++# Inherit some common QASSA stuff.
++$(call inherit-product, vendor/qassa/config/common_full_phone.mk)
+ TARGET_BOOT_ANIMATION_RES := 1080
+ 
+ #GApps
+ TARGET_GAPPS_ARCH := arm64
+ 
+ # Device identifier. This must come after all inclusions.
+-PRODUCT_NAME := aosp_capricorn
++PRODUCT_NAME := qassa_capricorn
+ PRODUCT_DEVICE := capricorn
+ PRODUCT_BRAND := Xiaomi
+ PRODUCT_MODEL := Mi 5s
+-- 
+2.56.1
+

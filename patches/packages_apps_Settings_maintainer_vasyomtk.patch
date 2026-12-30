@@ -1,0 +1,13 @@
+diff --git i/res/values/qassa_strings.xml w/res/values/qassa_strings.xml
+index ad48fb4d1b..ec4b0c5bac 100644
+--- i/res/values/qassa_strings.xml
++++ w/res/values/qassa_strings.xml
+@@ -417,7 +417,7 @@ Notifications may be delayed for these apps."</string>
+ 
+     <!-- About phone screen, QASSA version -->
+     <string name="maintainer">Maintainer</string>
+-    <string name="maintainer_name">ghou8s</string>
++    <string name="maintainer_name">vasyomtk</string>
+     <string name="qassa_version_title">QASSA version</string>
+ 
+     <!-- SELinux Status -->

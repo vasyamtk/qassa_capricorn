@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- QASSA About phone device info header -->
+    <string name="xd_device_name_summary">Mi 5S</string>
+    <string name="xd_chipset_type_summary">Qualcomm Snapdragon 821 (MSM8996)</string>
+    <string name="xd_gpu_summary">Adreno 530</string>
+    <string name="xd_camera_mp_summary">Sony IMX378 12 MP</string>
+    <string name="xd_screen_type_summary">1920 × 1080 (FHD)</string>
+</resources>

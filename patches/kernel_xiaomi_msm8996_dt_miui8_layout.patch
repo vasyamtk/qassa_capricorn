@@ -1,0 +1,31 @@
+diff --git i/arch/arm/boot/dts/qcom/msm8996-xiaomi-common.dtsi w/arch/arm/boot/dts/qcom/msm8996-xiaomi-common.dtsi
+index d588f84ba467..d57b0adca697 100644
+--- i/arch/arm/boot/dts/qcom/msm8996-xiaomi-common.dtsi
++++ w/arch/arm/boot/dts/qcom/msm8996-xiaomi-common.dtsi
+@@ -1809,21 +1809,19 @@
+ 		removed_regions: removed_regions@85800000 {
+ 			compatible = "removed-dma-pool";
+ 			no-map;
+-			reg = <0x0 0x85800000 0x0 0x4400000>;
++			reg = <0x0 0x85800000 0x0 0x3000000>;
+ 		};
+ 
+-		/delete-node/ peripheral_region@8ea00000;
+-		peripheral_mem: peripheral_region@8fe00000 {
++		peripheral_mem: peripheral_region@8ea00000 {
+ 			compatible = "removed-dma-pool";
+ 			no-map;
+-			reg = <0x0 0x8fe00000 0x0 0x2b00000>;
++			reg = <0x0 0x8ea00000 0x0 0x2b00000>;
+ 		};
+ 
+-		/delete-node/ modem_region@88800000;
+-		modem_mem: modem_region@89c00000 {
++		modem_mem: modem_region@88800000 {
+ 			compatible = "removed-dma-pool";
+ 			no-map;
+-			reg = <0x0 0x89c00000 0x0 0x6200000>;
++			reg = <0x0 0x88800000 0x0 0x6200000>;
+ 		};
+ 
+ 		ocimem_log: ocimem_log@0xb4000000 {
