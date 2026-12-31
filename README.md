@@ -142,8 +142,8 @@ git -C packages/apps/Settings apply "$KIT/patches/packages_apps_Settings_maintai
 
 Если `git am` просит identity:
 ```bash
-git -C device/xiaomi/capricorn config user.name vasyamtk
-git -C device/xiaomi/capricorn config user.email vasyamtk320@gmail.com
+git -C device/xiaomi/capricorn config user.name 
+git -C device/xiaomi/capricorn config user.email 
 ```
 
 ---
